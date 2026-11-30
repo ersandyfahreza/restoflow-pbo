@@ -109,7 +109,7 @@ pencabutan sesi server memerlukan koneksi. Tidak ada sinkronisasi offline.
 
 ## Data sumber dan batas
 
-`DATABASE RESTORAN.sql` dan `RestoFlow_Prompt.json` tetap utuh. Migrasi berada di
+`DATABASE RESTORAN.sql` tetap utuh. Migrasi berada di
 `supabase/migrations/`, dan pemeriksaan di `supabase/verify.sql`. 715 baris sumber
 dipertahankan saat impor. Sepuluh total historis berbeda dari detail; aplikasi menandainya.
 Harga item lama memakai pembanding harga menu terkini; transaksi baru menyimpan snapshot.
@@ -133,4 +133,4 @@ lisensi OFL masing-masing di `src/main/resources/fonts/`. Tidak ada gambar ekste
 JavaFX: https://openjfx.io/ — Jackson: https://github.com/FasterXML/jackson-databind —
 Maven: https://maven.apache.org/ — JUnit: https://junit.org/junit5/.
 Lisensi kode aplikasi belum ditetapkan pemilik. Jangan mengubah atau menghapus lisensi
-pustaka/runtime. Aplikasi dikembangkan dengan bantuan AI; validasi live tetap diperlukan.
+pustaka/runtime.

@@ -7,3 +7,9 @@ dist/
 .idea/
 *.iml
 *.log
+AGENTS.md
+RestoFlow_Prompt.json
+docs/RANCANGAN_JAVAFX.md
+docs/RANCANGAN_MAKALAH_RESTOFLOW.txt
+ringkasan_proyek_restoflow_desktop.md
+supabase/.temp/
